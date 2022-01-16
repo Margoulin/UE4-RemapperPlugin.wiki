@@ -12,6 +12,7 @@ That's the basics for remapping a key, but **don't forget to save** the new rema
 ## Check for duplicates keys
 
 Also, before calling ApplyChanges, it also possible to check if the user didn't input the same key for the same Action/Axis.
+
 CheckForDuplicateInputs function will check, and return a FRemapErrorData array, containing all duplicates founded.
 Functions are included to get duplicated Action/Axis, depending on the ErrorLayoutType :
 -Action_Action, use GetActionActionData to retrieve the duplicated actions
