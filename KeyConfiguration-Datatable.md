@@ -2,12 +2,17 @@
 
 ### InputName
 
+Represent the Action/Axis input name in the project settings.
 
 ### Layer
 
+Specify or not if this input is on another layer.
+For example, in a third person shooter, depending on your character aiming down or not, pressing the right trigger will result in different actions.
+Aiming->Shoot, Not aiming->melee  By specifying a different layer for those actions, you can avoid CheckDuplicate function to report having the same key assigned to those actions.
+
 ### EntryType
 	
-### AssociatedRow;
+Determine the type of the input. If the input is an action, then set it to Action. If it's an axis with a positive scale, set it to Axis_Pos. Otherwise set it to Axis_Neg.
 
 ## UI Only
 
@@ -22,3 +27,7 @@ Purely for UI use, means to allow or not the user to edit the keyboard key
 ### bCanEditGamepad
 
 Purely for UI use, means to allow or not the user to edit the Controller key
+
+### AssociatedRow
+
+This one is quite special, it's only for cases where controller and mouse/keyboard uses different Action/Axis. When it's not empty and filled with a another row name from the same table, it's possible to gather both rows and display them as one.
