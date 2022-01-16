@@ -8,11 +8,11 @@ Represent the Action/Axis input name in the project settings.
 
 Specify or not if this input is on another layer.
 For example, in a third person shooter, depending on your character aiming down or not, pressing the right trigger will result in different actions.
-Aiming->Shoot, Not aiming->melee  By specifying a different layer for those actions, you can avoid CheckDuplicate function to report having the same key assigned to those actions.
+Aiming->Shoot, Not aiming->melee  By specifying a different layer for those actions, you can avoid _CheckDuplicate_ function to report having the same key assigned to those actions.
 
 ### EntryType
 	
-Determine the type of the input. If the input is an action, then set it to Action. If it's an axis with a positive scale, set it to Axis_Pos. Otherwise set it to Axis_Neg.
+Determine the type of the input. If the input is an action, then set it to _Action_. If it's an axis with a positive scale, set it to _Axis_Pos_. Otherwise set it to _Axis_Neg_.
 
 ## UI Only
 
