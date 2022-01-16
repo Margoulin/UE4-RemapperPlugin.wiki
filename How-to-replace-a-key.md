@@ -2,20 +2,20 @@
 ***
 ## Remapping a key
 
-Remapping a key needs two steps, apply changes to FRemapInputSettings, and replace mappings in all PlayerInput classes.
-To apply the changes, ApplyChanges function from FRemapInputSettings will to the thing, passing an array of action changes and an array of axis changes.
-Then, to replace mappings in all PlayerInput classes, there's two way to do it. First, the RebuildAllKeyBindings function from RemapperBlueprintFunctionLibrary will iterate through all PlayerInput classes, and will rebuild keymaps by itself.
-But it's also possible to just get the PlayerInput class from a PlayerController, and call the ReplaceAndRebuildKeyBindings function to do the same thing.
+Remapping a key needs two steps, apply changes to _FRemapInputSettings_, and replace mappings in all _PlayerInput_ classes.
+To apply the changes, _ApplyChanges_ function from _FRemapInputSettings_ will to the thing, passing an array of action changes and an array of axis changes.
+Then, to replace mappings in all _PlayerInput_ classes, there's two way to do it. First, the _RebuildAllKeyBindings_ function from _RemapperBlueprintFunctionLibrary_ will iterate through all _PlayerInput_ classes, and will rebuild keymaps by itself.
+But it's also possible to just get the _PlayerInput_ class from a _PlayerController_, and call the _ReplaceAndRebuildKeyBindings_ function to do the same thing.
 
 That's the basics for remapping a key, but **don't forget to save** the new remap data somewhere, in a config file for example.
 
 ## Check for duplicates keys
 
-Also, before calling ApplyChanges, it also possible to check if the user didn't input the same key for the same Action/Axis.
-CheckForDuplicateInputs function will check, and return a FRemapErrorData array, containing all duplicates founded.
+Also, before calling _ApplyChanges_, it also possible to check if the user didn't input the same key for the same Action/Axis.
+_CheckForDuplicateInputs_ function will check, and return a _FRemapErrorData_ array, containing all duplicates founded.
 If the returned array is empty, then it does mean that no duplicates were found.
 
-Functions are included to get duplicated Action/Axis, depending on the ErrorLayoutType :
-* Action_Action, use GetActionActionData to retrieve the duplicated actions
-* Axis_Axis, use GetAxisAxisData to retrieve the duplicated axises
-* Action_Axis, use GetActionAxisData to retrieve the duplicated action and axis
+Functions are included to get duplicated Action/Axis, depending on the _ErrorLayoutType_ :
+* _Action_Action_, use _GetActionActionData_ to retrieve the duplicated actions
+* _Axis_Axis_, use _GetAxisAxisData_ to retrieve the duplicated axises
+* _Action_Axis_, use _GetActionAxisData_ to retrieve the duplicated action and axis
