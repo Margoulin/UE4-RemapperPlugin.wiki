@@ -13,6 +13,7 @@ That's the basics for remapping a key, but **don't forget to save** the new rema
 
 Also, before calling _ApplyChanges_, it also possible to check if the user didn't input the same key for the same Action/Axis.
 _CheckForDuplicateInputs_ function will check, and return a _FRemapErrorData_ array, containing all duplicates founded.
+It requires an 
 If the returned array is empty, then it does mean that no duplicates were found.
 
 Functions are included to get duplicated Action/Axis, depending on the _ErrorLayoutType_ :
