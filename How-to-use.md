@@ -10,5 +10,5 @@ Then the easiest way to use new mappings, it's to replace _PlayerInput_ data fro
 
 ## Profiles
 
-With a FActionRemapData array and a FAxisRemapData array, it's possible to create a FRemapProfile structure, and then save it in a Config file, in a Save File, etc....
-By just using the _FRemapInputSettings_ 's ApplyProfile node, the profile data will be loaded, all mappings will be re-generated. Then we just have to replace PlayerInput mappings (see Initialize PlayerInput with custom mappings)
+With a _FActionRemapData _array and a _FAxisRemapData _array, it's possible to create a _FRemapProfile _structure, and then save it in a Config file, in a Savefile, etc....
+By just using the _FRemapInputSettings_ 's _ApplyProfile _node, the profile data will be loaded, all mappings will be re-generated. Then we just have to replace _PlayerInput _mappings (see Initialize PlayerInput with custom mappings)
