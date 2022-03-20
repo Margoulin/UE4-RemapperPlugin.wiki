@@ -7,3 +7,8 @@ Before calling _GenerateMappings_, it's possible to use the _CheckRemappingsData
 ## Initialize PlayerInput with custom mappings
 
 Then the easiest way to use new mappings, it's to replace _PlayerInput_ data from the _PlayerController_, using _ReplaceActions_ and _ReplaceAxises_ functions. We also have _ForceRebuildKeymaps_ function, we don't need to call it during _BeginPlay_, because _PlayerInput_ will first build keymaps during the first _Tick_ call.
+
+##Profiles
+
+With a FActionRemapData array and a FAxisRemapData array, it's possible to create a FRemapProfile structure, and then save it in a Config file, in a Save File, etc....
+By just using the _FRemapInputSettings_ 's ApplyProfile node, the profile data will be loaded, all mappings will be re-generated. Then we just have to replace PlayerInput mappings (see Initialize PlayerInput with custom mappings)
